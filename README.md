@@ -6,7 +6,7 @@
 
 ## About 
 
-- The 2028 Summer Olympics will take place in Los Angeles, California. This project examines the planned Olympic venues for the games and analyzes the distribution of land surface temperatures across the Los Angeles urban area, with a focus on how temperatures vary around individual Olympic facilities. In an already densely populated, highly urbanized, and hot environment, understanding these temperature differences can provide insight into the environmental conditions surrounding the venues and the potential challenges of hosting a major outdoor sporting event.
+- The 2028 Summer Olympics will take place in Los Angeles, California. This project examines the planned Olympic venues for the games and analyzes the distribution of land surface temperatures across the Los Angeles urban area, with a focus on how temperatures vary around Olympic facilities. In an already densely populated, highly urbanized, and hot environment, understanding these temperature differences can provide insight into the environmental conditions surrounding the venues and the potential challenges of hosting a major outdoor sporting event.
 
 ## Repository Structure 
 
